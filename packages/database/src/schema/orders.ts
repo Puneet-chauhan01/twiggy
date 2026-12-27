@@ -10,10 +10,10 @@ import {
   timestamp,
   uuid,
 } from "drizzle-orm/pg-core";
-import { users } from "./auth";
-import { dishes, restaurants } from "./catalogue";
-import { orderConfirmations } from "./commerce";
-import { dishVegTypeEnum, orderStatusEnum } from "./enums";
+import { users } from "./auth.js";
+import { dishes, restaurants } from "./catalogue.js";
+import { orderConfirmations } from "./commerce.js";
+import { dishVegTypeEnum, orderStatusEnum } from "./enums.js";
 
 export const orders = pgTable(
   "orders",

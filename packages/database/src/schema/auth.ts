@@ -11,7 +11,7 @@ import {
   uniqueIndex,
   uuid,
 } from "drizzle-orm/pg-core";
-import { userDietEnum } from "./enums";
+import { userDietEnum } from "./enums.js";
 
 export const users = pgTable("users", {
   id: uuid("id").defaultRandom().primaryKey(),

@@ -10,7 +10,7 @@ import {
   text,
   timestamp,
 } from "drizzle-orm/pg-core";
-import { dishVegTypeEnum } from "./enums";
+import { dishVegTypeEnum } from "./enums.js";
 
 /**
  * Restaurants table — mirrors exact fields from data/source/restaurants.json.

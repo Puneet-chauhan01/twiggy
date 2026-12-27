@@ -10,8 +10,8 @@ import {
   uniqueIndex,
   uuid,
 } from "drizzle-orm/pg-core";
-import { users } from "./auth";
-import { dishes, restaurants } from "./catalogue";
+import { users } from "./auth.js";
+import { dishes, restaurants } from "./catalogue.js";
 
 /**
  * Each user can have at most one active single-restaurant cart at a time,

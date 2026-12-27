@@ -1,5 +1,5 @@
 import { customType, index, integer, pgTable, text, timestamp, uniqueIndex } from "drizzle-orm/pg-core";
-import { dishes } from "./catalogue";
+import { dishes } from "./catalogue.js";
 
 const pgVector768 = customType<{ data: number[]; driverData: string }>({
   dataType() {
