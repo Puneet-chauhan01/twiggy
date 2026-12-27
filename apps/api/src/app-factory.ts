@@ -1,5 +1,6 @@
 import cors from "@fastify/cors";
 import Fastify from "fastify";
+import type { FastifyInstance } from "fastify";
 import type { Database } from "@twiggy/database";
 import type { Env } from "./config/env.js";
 import { registerErrorHandler } from "./plugins/error-handler.js";
@@ -13,13 +14,19 @@ import { healthRoutes } from "./routes/health.js";
 import { mcpRoutes } from "./routes/mcp.js";
 import { profileRoutes } from "./routes/profile.js";
 
-export async function buildApp(env: Env, db?: Database) {
-  const app = Fastify({
+export function createFastifyOptions(env: Env) {
+  return {
     logger: {
       level: env.LOG_LEVEL,
     },
-  });
+  };
+}
 
+export async function registerApplication(
+  app: FastifyInstance,
+  env: Env,
+  db?: Database
+): Promise<void> {
   const allowedOrigins = env.CORS_ORIGIN.split(",")
     .map((origin) => origin.trim())
     .filter(Boolean);
@@ -43,6 +50,10 @@ export async function buildApp(env: Env, db?: Database) {
     await app.register(conversationRoutes, { db });
     await app.register(mcpRoutes, { db });
   }
+}
 
+export async function buildApp(env: Env, db?: Database) {
+  const app = Fastify(createFastifyOptions(env));
+  await registerApplication(app, env, db);
   return app;
 }

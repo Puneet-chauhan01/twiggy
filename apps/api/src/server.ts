@@ -1,11 +1,13 @@
 import { createDatabase } from "@twiggy/database";
-import { buildApp } from "./app-factory.js";
+import Fastify from "fastify";
+import { createFastifyOptions, registerApplication } from "./app-factory.js";
 import { loadEnv } from "./config/env.js";
 
 async function start() {
   const env = loadEnv();
   const dbConnection = env.DATABASE_URL ? createDatabase(env.DATABASE_URL) : undefined;
-  const app = await buildApp(env, dbConnection?.db);
+  const app = Fastify(createFastifyOptions(env));
+  await registerApplication(app, env, dbConnection?.db);
 
   let shuttingDown = false;
   const shutdown = async (signal: string) => {
