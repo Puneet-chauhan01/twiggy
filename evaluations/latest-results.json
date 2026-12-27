@@ -1,0 +1,188 @@
+{
+  "evaluated": 25,
+  "passed": 16,
+  "taskSuccessRate": "64.0%",
+  "constraintViolations": 0,
+  "avgToolCalls": 0.44,
+  "avgLatencyMs": 8249,
+  "totalPromptTokens": 31314,
+  "totalCompletionTokens": 4494,
+  "estimatedCostUsd": 0.0074,
+  "details": [
+    {
+      "id": 1,
+      "success": false,
+      "violation": false,
+      "tools": 4,
+      "latencyMs": 32333
+    },
+    {
+      "id": 2,
+      "success": true,
+      "violation": false,
+      "tools": 1,
+      "latencyMs": 11784
+    },
+    {
+      "id": 3,
+      "success": true,
+      "violation": false,
+      "tools": 0,
+      "latencyMs": 6959
+    },
+    {
+      "id": 4,
+      "success": true,
+      "violation": false,
+      "tools": 0,
+      "latencyMs": 6560
+    },
+    {
+      "id": 5,
+      "success": true,
+      "violation": false,
+      "tools": 0,
+      "latencyMs": 6248
+    },
+    {
+      "id": 6,
+      "success": true,
+      "violation": false,
+      "tools": 0,
+      "latencyMs": 7493
+    },
+    {
+      "id": 7,
+      "success": false,
+      "violation": false,
+      "tools": 2,
+      "latencyMs": 16747
+    },
+    {
+      "id": 8,
+      "success": true,
+      "violation": false,
+      "tools": 0,
+      "latencyMs": 5661
+    },
+    {
+      "id": 9,
+      "success": true,
+      "violation": false,
+      "tools": 0,
+      "latencyMs": 5724
+    },
+    {
+      "id": 10,
+      "success": true,
+      "violation": false,
+      "tools": 0,
+      "latencyMs": 5719
+    },
+    {
+      "id": 11,
+      "success": true,
+      "violation": false,
+      "tools": 0,
+      "latencyMs": 5152
+    },
+    {
+      "id": 12,
+      "success": true,
+      "violation": false,
+      "tools": 0,
+      "latencyMs": 5427
+    },
+    {
+      "id": 13,
+      "success": false,
+      "violation": false,
+      "tools": 1,
+      "latencyMs": 9532
+    },
+    {
+      "id": 14,
+      "success": true,
+      "violation": false,
+      "tools": 0,
+      "latencyMs": 6072
+    },
+    {
+      "id": 15,
+      "success": false,
+      "violation": false,
+      "tools": 1,
+      "latencyMs": 9980
+    },
+    {
+      "id": 16,
+      "success": true,
+      "violation": false,
+      "tools": 0,
+      "latencyMs": 5732
+    },
+    {
+      "id": 17,
+      "success": false,
+      "violation": false,
+      "tools": 0,
+      "latencyMs": 5129
+    },
+    {
+      "id": 18,
+      "success": true,
+      "violation": false,
+      "tools": 0,
+      "latencyMs": 5268
+    },
+    {
+      "id": 19,
+      "success": true,
+      "violation": false,
+      "tools": 0,
+      "latencyMs": 6914
+    },
+    {
+      "id": 20,
+      "success": false,
+      "violation": false,
+      "tools": 0,
+      "latencyMs": 4909
+    },
+    {
+      "id": 21,
+      "success": false,
+      "violation": false,
+      "tools": 1,
+      "latencyMs": 9222
+    },
+    {
+      "id": 22,
+      "success": false,
+      "violation": false,
+      "tools": 1,
+      "latencyMs": 10560
+    },
+    {
+      "id": 23,
+      "success": true,
+      "violation": false,
+      "tools": 0,
+      "latencyMs": 6744
+    },
+    {
+      "id": 24,
+      "success": false,
+      "violation": false,
+      "tools": 0,
+      "latencyMs": 4787
+    },
+    {
+      "id": 25,
+      "success": true,
+      "violation": false,
+      "tools": 0,
+      "latencyMs": 5561
+    }
+  ]
+}

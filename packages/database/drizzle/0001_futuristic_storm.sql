@@ -1,0 +1,1 @@
+ALTER TABLE "user_profiles" ADD COLUMN "default_budget_paise" integer DEFAULT 50000 NOT NULL;
