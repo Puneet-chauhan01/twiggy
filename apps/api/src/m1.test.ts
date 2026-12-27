@@ -2,7 +2,7 @@ import { randomUUID } from "node:crypto";
 import { inArray } from "drizzle-orm";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { createDatabase, users } from "@twiggy/database";
-import { buildApp } from "./app.js";
+import { buildApp } from "./app-factory.js";
 import { loadEnv, loadRootEnvIfNeeded } from "./config/env.js";
 
 loadRootEnvIfNeeded();

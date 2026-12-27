@@ -1,5 +1,5 @@
 import { createDatabase } from "@twiggy/database";
-import { buildApp } from "./app.js";
+import { buildApp } from "./app-factory.js";
 import { loadEnv } from "./config/env.js";
 
 async function start() {

@@ -5,7 +5,7 @@ import { Client } from "@modelcontextprotocol/sdk/client/index.js";
 import { StreamableHTTPClientTransport } from "@modelcontextprotocol/sdk/client/streamableHttp.js";
 import { inArray } from "drizzle-orm";
 import { createDatabase, orders, users } from "@twiggy/database";
-import { buildApp } from "./app.js";
+import { buildApp } from "./app-factory.js";
 import { loadEnv, loadRootEnvIfNeeded } from "./config/env.js";
 
 const REPO_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../../..");

@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { healthResponseSchema, apiErrorSchema } from "@twiggy/shared";
-import { buildApp } from "./app.js";
+import { buildApp } from "./app-factory.js";
 import { loadEnv } from "./config/env.js";
 
 describe("Twiggy API", () => {

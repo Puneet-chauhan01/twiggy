@@ -9,7 +9,7 @@ import {
   restaurants,
   users,
 } from "@twiggy/database";
-import { buildApp } from "./app.js";
+import { buildApp } from "./app-factory.js";
 import { loadEnv, loadRootEnvIfNeeded } from "./config/env.js";
 
 loadRootEnvIfNeeded();

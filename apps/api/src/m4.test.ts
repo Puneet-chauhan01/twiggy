@@ -1,7 +1,7 @@
 import { eq, inArray } from "drizzle-orm";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { createDatabase, dishes, orders, restaurants, users } from "@twiggy/database";
-import { buildApp } from "./app.js";
+import { buildApp } from "./app-factory.js";
 import { loadEnv, loadRootEnvIfNeeded } from "./config/env.js";
 
 loadRootEnvIfNeeded();
