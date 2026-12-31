@@ -1,5 +1,5 @@
 # Twiggy Genie
-
+Deployed URL :- https://twiggy-genei-cd1ozxntu-pschauhan6149-6277.vercel.app/
 **Twiggy Genie: an AI food-ordering experience backed by a shared commerce API and MCP tools.**
 
 Twiggy Genie is a TypeScript `pnpm` modular monolith for restaurant discovery, menu search, carts, checkout previews, and order tracking across Bengaluru, Chennai, Delhi, Hyderabad, Mumbai, and Pune.
